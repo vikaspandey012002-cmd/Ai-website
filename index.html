@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Website — Create AI Images & Videos</title>
+  <meta name="description" content="Create AI images and AI videos from text prompts. Free plan and low-cost paid plans.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">AI<span>Website</span></div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#create" class="btn btn-small">Start Free</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="tag">Free to start · Low-cost plans</p>
+    <h1>Turn your words into<br><span class="grad">AI images & videos</span></h1>
+    <p class="sub">Type what you imagine. Get stunning visuals for reels, ads and social media in seconds — without expensive subscriptions.</p>
+
+    <div class="create" id="create">
+      <div class="mode">
+        <button class="mode-btn active" data-mode="image">🖼️ Image</button>
+        <button class="mode-btn" data-mode="video">🎬 Video</button>
+      </div>
+      <div class="prompt-row">
+        <input id="prompt" type="text" placeholder="e.g. A neon-lit Mumbai street at night, cinematic" maxlength="300">
+        <button id="generate" class="btn">Generate</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <h2>Everything you need to create</h2>
+    <div class="grid">
+      <div class="card"><div class="icon">🖼️</div><h3>AI Images</h3><p>High-quality images from a single prompt, in any style.</p></div>
+      <div class="card"><div class="icon">🎬</div><h3>AI Videos</h3><p>Short videos for reels, ads and stories — straight from text.</p></div>
+      <div class="card"><div class="icon">⚡</div><h3>Fast & Simple</h3><p>No editing skills needed. Type, click, download.</p></div>
+      <div class="card"><div class="icon">💸</div><h3>Affordable</h3><p>Priced for creators and small businesses, not big studios.</p></div>
+    </div>
+  </section>
+
+  <section class="pricing" id="pricing">
+    <h2>Simple, low-cost pricing</h2>
+    <div class="grid plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="price">₹0</p>
+        <ul><li>Daily free image credits</li><li>Standard quality</li><li>Personal use</li></ul>
+        <a href="#create" class="btn btn-outline">Start Free</a>
+      </div>
+      <div class="plan featured">
+        <span class="badge">Popular</span>
+        <h3>Basic</h3>
+        <p class="price">Coming soon</p>
+        <ul><li>More image credits</li><li>Video generation</li><li>HD downloads</li></ul>
+        <a href="#create" class="btn">Join Waitlist</a>
+      </div>
+      <div class="plan">
+        <h3>Pro</h3>
+        <p class="price">Coming soon</p>
+        <ul><li>High limits</li><li>Faster generation</li><li>Priority queue</li></ul>
+        <a href="#create" class="btn btn-outline">Join Waitlist</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> AI Website · Made in India 🇮🇳</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
